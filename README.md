@@ -1,4 +1,9 @@
 <h1 align="center"><b>Hi there, I'm Masih Roughani! 👋</b></h1>
+<p align="center">
+  <a href="https://masih-roughani.github.io/"><strong>Visit my interactive portfolio ↗</strong></a><br/>
+  Projects, skills and experience
+</p>
+
 <p align="center"><i>"Known as Jesus by friends"</i> 😄</p>
 <img src="image-jesus.png" alt="Jesus Coding" width="100%"/>
 

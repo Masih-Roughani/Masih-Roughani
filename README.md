@@ -4,6 +4,10 @@
   Projects, skills and experience
 </p>
 
+<a href="https://masih-roughani.github.io/">
+  <img src="portfolio-preview.png" alt="Preview of Masih Roughani's interactive portfolio — click to visit the live website" width="100%"/>
+</a>
+
 <p align="center"><i>"Known as Jesus by friends"</i> 😄</p>
 <img src="image-jesus.png" alt="Jesus Coding" width="100%"/>
 

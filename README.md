@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hi there, I'm Masih Roughani! 👋</b></h1>
 <p align="center">
-  <a href="https://masih-roughani.github.io/"><strong>Visit my interactive portfolio ↗</strong></a><br/>
+  <a href="https://masih-roughani.github.io/"><strong>visit my portfolio</strong></a><br/>
   Projects, skills and experience
 </p>
 
